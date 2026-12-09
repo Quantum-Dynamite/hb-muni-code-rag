@@ -36,5 +36,5 @@ It opens in Google Sheets or Excel; download it back as CSV when you're done.
 - The three "not in code" questions test whether Google invents an answer
   where ours says "the code doesn't address this".
 
-When it's filled in, save it over the same file and I'll add the results to
-the comparison table.
+When it's filled in, save it over the same file and add the results to the
+comparison table in [decisions.md](decisions.md).

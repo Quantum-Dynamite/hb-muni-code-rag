@@ -10,6 +10,24 @@ professional questions?
 
 Not legal advice. The official code on enCodePlus is the source of record.
 
+## Results
+
+On 37 test questions with known answers (details and caveats in
+[docs/decisions.md](docs/decisions.md)):
+
+| Search | Correct section first | Correct section in top 5 |
+|---|---|---|
+| This project (the question as typed) | 81% | 100% |
+| enCodePlus keyword search (key words only) | 54% | 70% |
+
+enCodePlus returns nothing for full-sentence questions, so it was given each
+question's key words. It misses most when people's words differ from the
+code's: "Airbnb" for short-term rental, "styrofoam" for polystyrene.
+
+Answers, on 40 questions with Gemini 4 Hydrogen: 98% of expected facts
+stated, no wrong facts, and every quote checked against the section text.
+About 10 seconds and $0.02 per answer.
+
 ## How it works
 
 1. **Download** the full code as one Word file (`scripts/download_code.py`).
