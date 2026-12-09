@@ -1,0 +1,28 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Secrets: API keys and service account files never go in git
+.env
+.env.*
+*.json.key
+*.pem
+*.key
+service-account*.json
+application_default_credentials.json
+client_secret*.json
+
+# Downloaded and generated data: rebuilt by the scripts
+data/raw/*.docx
+data/processed/
+
+# macOS
+.DS_Store
+
+# Pages saved from a browser
+data/raw/*.html
+data/raw/*_files/
+
+# Evaluation run logs
+data/eval/results/*.log

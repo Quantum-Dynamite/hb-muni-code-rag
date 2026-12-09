@@ -1,0 +1,6 @@
+{"_about": "enCodePlus keyword search, run in Chrome on 2026-12-03 with the keywords in encodeplus_keywords.json. rank = position of the first correct section among all results (sections and definitions), null = not in the top 10. Full-sentence questions return no results (tested with r01).",
+ "r01": null, "r02": 1, "r03": 3, "r04": null, "r05": 1, "r06": null, "r07": 1, "r08": null, "r09": 1, "r10": 1,
+ "r11": null, "r12": 1, "r13": 2, "r14": 1, "r15": 1, "r16": null,
+ "p01": 1, "p02": null, "p03": null, "p04": 2, "p05": 1, "p06": 1, "p07": 1, "p08": 1, "p09": 1, "p10": null,
+ "p11": 1, "p12": 1, "p13": 2, "p14": 2, "p15": 1, "p16": null, "p17": 9, "p18": 4, "p19": 1,
+ "l01": 1, "l02": 1}

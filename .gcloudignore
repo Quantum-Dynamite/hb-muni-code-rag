@@ -1,0 +1,15 @@
+# Files NOT uploaded to Cloud Build when deploying. gcloud reads this file
+# instead of .gitignore, so the search index in data/processed/ (which git
+# ignores) still gets uploaded.
+.git
+.gitignore
+.gcloudignore
+.venv/
+__pycache__/
+docs/
+data/eval/
+data/raw/*.docx
+data/raw/*.html
+data/raw/*_files/
+data/processed/embedding_cache.jsonl
+data/processed/answers.jsonl
